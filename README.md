@@ -107,4 +107,4 @@ Retaining 25% of the high-risk group would keep about 85 customers and protect r
 
 ---
 
-**[Your Name]** · [LinkedIn](https://www.linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
+**Yukti Dang** · [LinkedIn](https://www.linkedin.com/in/yuktidang/) · [Email](yuktidang1996@gmail.com)
